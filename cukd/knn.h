@@ -545,7 +545,7 @@ namespace cukd {
   template<int k>
   inline __host__ __device__
   float FixedCandidateList<k>::maxRadius2() const
-  { return decode_dist2(entry[k-1]); }
+  { return BaseCandidateList::decode_dist2(entry[k - 1]); }
     
   namespace cct {
     template<typename CandidateList,
